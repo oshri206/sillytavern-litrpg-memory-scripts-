@@ -1,0 +1,11 @@
+{
+  "name": "Valdris Story Intelligence",
+  "author": "OpenAI Codex",
+  "version": "0.1.0",
+  "description": "Narrative-aware story intelligence for SillyTavern.",
+  "entry": "index.js",
+  "style": "style.css",
+  "permissions": ["lorebook", "chat", "ui"],
+  "tags": ["litrpg", "memory", "lorebook", "story"],
+  "min_sillytavern_version": "1.10.0"
+}
