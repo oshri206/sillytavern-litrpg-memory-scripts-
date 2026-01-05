@@ -1,0 +1,47 @@
+#valdris-story-panel {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  width: 280px;
+  padding: 12px;
+  background: rgba(20, 20, 30, 0.95);
+  color: #f0f0f5;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  font-family: "Inter", "Segoe UI", sans-serif;
+  z-index: 9999;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+}
+
+#valdris-story-panel .valdris-header {
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+#valdris-story-panel .valdris-counts,
+#valdris-story-panel .valdris-recent {
+  font-size: 12px;
+  margin-bottom: 8px;
+  line-height: 1.4;
+}
+
+#valdris-story-panel .valdris-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+#valdris-story-panel .valdris-btn {
+  flex: 1 1 120px;
+  padding: 6px;
+  font-size: 12px;
+  background: #2f3a55;
+  color: #f0f0f5;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+#valdris-story-panel .valdris-btn:hover {
+  background: #3a4a6c;
+}
